@@ -1,6 +1,6 @@
 # Alice Lemaire
 
-MSc student at CentraleSupelec x EPFL | Quantitative Research & Trading
+MSc student at CentraleSupélec x EPFL | Quantitative Research & Trading
 
 ## Research Interests
 
